@@ -15,6 +15,7 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
   --pink:#C2185B;
   --lav:#F8F4FC;
   --bar-bg:#F3EAFE;
+  --top5:rgba(194,24,91,.06);
 }
 
 .rg-prank-top10 .head{
@@ -54,8 +55,12 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
   vertical-align:middle;
 }
 
+.rg-prank-top10 tbody tr:nth-child(even){
+  background:rgba(91,44,111,.02);
+}
+
 .rg-prank-top10 tbody tr.top5{
-  background:rgba(194,24,91,.06);
+  background:var(--top5);
 }
 
 .rg-prank-top10 .rank{
@@ -67,44 +72,23 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
   font-weight:800;
 }
 
+.rg-prank-top10 .pct{
+  font-weight:900;
+  color:var(--plum);
+  margin-bottom:6px;
+}
+
 .rg-prank-top10 .bar-wrap{
   background:var(--bar-bg);
   border-radius:999px;
-  height:10px;
-  position:relative;
+  height:12px;
   overflow:hidden;
 }
 
 .rg-prank-top10 .bar{
   height:100%;
   background:linear-gradient(90deg,#C2185B,#5B2C6F);
-}
-
-.rg-prank-top10 .pct{
-  font-weight:900;
-  color:var(--plum);
-  margin-bottom:4px;
-}
-
-.rg-prank-top10 .odds{
-  display:inline-block;
-  padding:4px 8px;
   border-radius:999px;
-  background:var(--lav);
-  color:var(--pink);
-  font-weight:800;
-  font-size:12px;
-}
-
-.rg-prank-top10 .signal{
-  font-size:12px;
-  line-height:1.35;
-}
-
-.rg-prank-top10 .signal small{
-  display:block;
-  color:var(--muted);
-  font-size:11px;
 }
 
 .rg-prank-top10 .footer{
@@ -136,9 +120,7 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
       <tr>
         <th>Rank</th>
         <th>State</th>
-        <th>Implied Probability</th>
-        <th>Relative Odds</th>
-        <th>Top Search Signal</th>
+        <th>Implied Probability of Being Pranked</th>
       </tr>
     </thead>
 
@@ -150,8 +132,6 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
           <div class="pct">45.0%</div>
           <div class="bar-wrap"><div class="bar" style="width:100%"></div></div>
         </td>
-        <td><span class="odds">1 in 2</span></td>
-        <td class="signal">april fools pranks<small>8,725 searches</small></td>
       </tr>
 
       <tr class="top5">
@@ -159,10 +139,8 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
         <td class="state">Colorado</td>
         <td>
           <div class="pct">36.9%</div>
-          <div class="bar-wrap"><div class="bar" style="width:82%"></div></div>
+          <div class="bar-wrap"><div class="bar" style="width:90%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">april fools / best pranks<small>10,675 / 3,450</small></td>
       </tr>
 
       <tr class="top5">
@@ -172,8 +150,6 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
           <div class="pct">35.8%</div>
           <div class="bar-wrap"><div class="bar" style="width:80%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">april fools / funny pranks<small>10,300 / 1,005</small></td>
       </tr>
 
       <tr class="top5">
@@ -181,10 +157,8 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
         <td class="state">South Dakota</td>
         <td>
           <div class="pct">35.8%</div>
-          <div class="bar-wrap"><div class="bar" style="width:80%"></div></div>
+          <div class="bar-wrap"><div class="bar" style="width:70%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">prank call numbers<small>420 searches</small></td>
       </tr>
 
       <tr class="top5">
@@ -192,10 +166,8 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
         <td class="state">Idaho</td>
         <td>
           <div class="pct">35.2%</div>
-          <div class="bar-wrap"><div class="bar" style="width:78%"></div></div>
+          <div class="bar-wrap"><div class="bar" style="width:60%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">april fools / best pranks<small>3,325 / 1,080</small></td>
       </tr>
 
       <tr>
@@ -203,10 +175,8 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
         <td class="state">Massachusetts</td>
         <td>
           <div class="pct">35.1%</div>
-          <div class="bar-wrap"><div class="bar" style="width:78%"></div></div>
+          <div class="bar-wrap"><div class="bar" style="width:50%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">april fools / funny pranks<small>11,775 / 1,230</small></td>
       </tr>
 
       <tr>
@@ -214,10 +184,8 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
         <td class="state">Washington</td>
         <td>
           <div class="pct">35.0%</div>
-          <div class="bar-wrap"><div class="bar" style="width:78%"></div></div>
+          <div class="bar-wrap"><div class="bar" style="width:40%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">calls / text pranks<small>372.5 / 170</small></td>
       </tr>
 
       <tr>
@@ -225,10 +193,8 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
         <td class="state">Nevada</td>
         <td>
           <div class="pct">34.4%</div>
-          <div class="bar-wrap"><div class="bar" style="width:76%"></div></div>
+          <div class="bar-wrap"><div class="bar" style="width:30%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">april fools / calls<small>5,200 / 227.5</small></td>
       </tr>
 
       <tr>
@@ -236,10 +202,8 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
         <td class="state">Nebraska</td>
         <td>
           <div class="pct">34.2%</div>
-          <div class="bar-wrap"><div class="bar" style="width:76%"></div></div>
+          <div class="bar-wrap"><div class="bar" style="width:20%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">april fools / funny pranks<small>3,150 / 307.5</small></td>
       </tr>
 
       <tr>
@@ -247,16 +211,14 @@ section.rg-prank-top10 *{ box-sizing:border-box; font-family:inherit; }
         <td class="state">Hawaii</td>
         <td>
           <div class="pct">34.1%</div>
-          <div class="bar-wrap"><div class="bar" style="width:76%"></div></div>
+          <div class="bar-wrap"><div class="bar" style="width:10%"></div></div>
         </td>
-        <td><span class="odds">1 in 3</span></td>
-        <td class="signal">april fools / funny pranks<small>2,200 / 325</small></td>
       </tr>
     </tbody>
   </table>
 
   <div class="footer">
-    <div class="footer-note">Implied probability is derived from relative prank activity based on April search data from 2022 to 2025.</div>
+    <div class="footer-note">Implied probability reflects relative likelihood based on April search behavior from 2022 to 2025.</div>
     <img src="https://i.postimg.cc/X7YzrBkg/download-1.png" alt="Rotogrinders logo">
   </div>
 </div>
